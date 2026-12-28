@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480"><rect width="720" height="480" fill="#ffe2cd"/>
+ <g stroke="#ffffff" stroke-width="2.5" fill="none" opacity=".65"><circle cx="360" cy="213" r="166"/><circle cx="360" cy="213" r="191"/><circle cx="360" cy="213" r="220"/><circle cx="360" cy="213" r="252"/></g>
+ <circle cx="360" cy="213" fill="#fff" opacity=".75" r="143"/>
+ <g stroke="#2347cd" stroke-width="6" stroke-linecap="round" fill="none"><path d="M105 118v38m-19-19h38m425 175v33m-16-16h33M102 316q43-33 44-10t28-14m381-165q-13-43 16-33t20-28"/></g>
+ <g transform="translate(246 106) scale(3.56)" fill="none" stroke="#2347cd" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.25"><circle cx="21" cy="36" r="15" fill="#fff"/><circle cx="21" cy="36" r="10"/><circle cx="41" cy="36" r="15" fill="#ffd447"/><circle cx="41" cy="36" r="10" fill="white"/><path d="M21 21l-9-9 4-5h10l4 5z" fill="#ffcf35"/><path d="M13 12h16m-9-4-2 4 3 8 3-8-2-4M42 9v7m-3-3.5h6M51 16l3-3"/></g>
+ <text x="360" y="440" fill="#18274e" font-family="sans-serif" font-size="24" font-weight="bold" text-anchor="middle" letter-spacing="3">IMAGE PLACEHOLDER</text></svg>
