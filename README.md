@@ -1,5 +1,9 @@
 # Celebrate • Event Celebration Booking System
 
+**[Open the live demo](https://prasannaduba.github.io/event-celebration-booking-system/)**
+
+Explore the gallery, choose a package and preview a booking or enquiry. The GitHub Pages demo keeps everything in your browser. Run the full app locally to save requests in SQLite and use the admin dashboard.
+
 A full-stack booking request and enquiry website for weddings, birthdays, corporate events, anniversaries and custom celebrations. The browser uses plain HTML, CSS and JavaScript. Express serves those files and the API. Node's built-in SQLite driver keeps the records on disk. The project runs without a separate database installer or frontend build.
 
 ## Run locally
