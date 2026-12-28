@@ -1,0 +1,101 @@
+[hidden] {
+  display: none !important;
+}
+.container {
+  max-width: 960px;
+}
+#login {
+  max-width: 420px;
+  margin: auto;
+  grid-template-columns: 1fr;
+}
+h1 {
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+  margin-bottom: 1.2rem;
+}
+#login h1 {
+  font-size: 1.95rem;
+}
+#notice {
+  margin: 1rem auto;
+  text-align: center;
+  font-weight: 620;
+  max-width: 65ch;
+}
+#notice:empty {
+  display: none;
+}
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+.tools button {
+  margin: 0;
+  min-height: 44px;
+  background: white;
+}
+.tools button[aria-pressed='true'] {
+  background: var(--blue);
+  color: white;
+}
+#entries {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+article {
+  background: white;
+  padding: clamp(1rem, 3vw, 1.7rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow-wrap: anywhere;
+}
+article p {
+  white-space: pre-wrap;
+  margin-block: 0.45rem;
+}
+article h2 {
+  font-size: 1.3rem;
+}
+.edit {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: none;
+  border-top: 1px solid var(--line);
+  margin-top: 1rem;
+  padding: 1rem 0 0;
+  box-shadow: none;
+  border-radius: 0;
+}
+.edit :is(select, input, textarea) {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 1rem;
+  font-weight: 400;
+}
+.edit textarea {
+  min-height: 4rem;
+}
+.edit .result {
+  align-self: center;
+  grid-column: span 2;
+  font-weight: 620;
+  color: #145930;
+}
+.edit .result.error,
+#notice.error {
+  color: var(--error);
+}
+@media (max-width: 660px) {
+  .edit {
+    grid-template-columns: 1fr;
+  }
+  .edit .result {
+    grid-column: 1;
+  }
+  .tools button {
+    padding: 0.65rem 0.85rem;
+  }
+}

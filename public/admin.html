@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Admin | Celebrate</title>
+    <link rel="icon" href="/images/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/admin.css" />
+    <script defer src="/admin.js"></script>
+  </head>
+  <body class="tint">
+    <header class="topbar">
+      <nav class="container" aria-label="Admin">
+        <a class="brand" href="/"
+          ><img src="/images/mark.svg" alt="" width="41" height="41" />Celebrate</a
+        >
+        <button class="btn ghost" hidden id="logout">Sign out</button>
+      </nav>
+    </header>
+    <main class="container block">
+      <form id="login" method="post" action="/api/admin/login">
+        <h1>Admin sign in</h1>
+        <div class="field">
+          <label for="password">Admin password</label
+          ><input
+            id="password"
+            name="password"
+            type="password"
+            required
+            autocomplete="current-password"
+            maxlength="256"
+          />
+        </div>
+        <button class="btn primary" type="submit">Sign in</button>
+      </form>
+      <section id="board" aria-labelledby="title" hidden>
+        <div class="tools">
+          <button class="btn ghost" id="bookings" aria-pressed="true">Bookings</button
+          ><button id="enquiries" class="btn ghost" aria-pressed="false">Enquiries</button
+          ><button class="btn ghost" id="refresh">Refresh</button>
+        </div>
+        <h1 tabindex="-1" id="title">Bookings</h1>
+        <div id="entries"></div>
+        <div id="pager" class="tools">
+          <button class="btn ghost" id="previous">Previous</button><span id="page"></span
+          ><button class="btn ghost" id="more">Next</button>
+        </div>
+      </section>
+      <p id="notice" role="status" tabindex="-1"></p>
+    </main>
+    <template id="edit">
+      <form class="edit">
+        <div class="field">
+          <label
+            >Status<select name="status">
+              <option value="pending">Pending</option>
+              <option value="confirmed">Confirmed</option>
+              <option value="completed">Completed</option>
+              <option value="cancelled">Cancelled</option>
+            </select></label
+          >
+        </div>
+        <div class="field">
+          <label>Event date<input type="date" name="date" required /></label>
+        </div>
+        <div class="field">
+          <label>Guest count<input type="number" name="guests" required min="1" max="1000000" /></label>
+        </div>
+        <div class="field wide">
+          <label>Private staff notes<textarea maxlength="1500" name="staffNote"></textarea></label>
+        </div>
+        <button type="submit" class="btn primary">Save changes</button>
+        <p class="result" role="status"></p>
+      </form>
+    </template>
+  </body>
+</html>
